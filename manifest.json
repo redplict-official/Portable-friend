@@ -1,0 +1,17 @@
+{
+  "name": "Portable friend",
+  "short_name": "PortFriend",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#ff7272",
+  "theme_color": "#ff7272",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
